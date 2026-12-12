@@ -15,7 +15,7 @@ EXCUSE = (
     "I guarded a parking meter for 17 minutes, arms crossed "
     "like a curbside bailiff; it expired. I don't own a car."
 )
-LIMIT = 200
+LIMIT = 200  # one line, at most 200 characters (gate)
 
 
 def cleaned(line):
